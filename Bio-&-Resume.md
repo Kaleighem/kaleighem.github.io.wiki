@@ -7,5 +7,6 @@ A short 100+ word bio about myself.
 1. High School
 2. Community College
 3. Eastern
+
 ## Experience
 ## Skill Set
