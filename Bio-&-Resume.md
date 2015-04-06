@@ -11,4 +11,4 @@ A short 100+ word bio about myself.
 ## Experience
 ## Skill Set
 * DEsign stuff
-*draw stuff
+* draw stuff
