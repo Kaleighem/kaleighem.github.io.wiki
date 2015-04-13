@@ -4,7 +4,11 @@
 
 * [Portlandia- Dumpster Diving] (https://youtu.be/vuD1oDth6es) <iframe width="854" height="510" src="https://www.youtube.com/embed/vuD1oDth6es" frameborder="0" allowfullscreen></iframe>
 
-8 [The Emporer Gets a Job] (https://youtu.be/aKWVCv8uWDI) <iframe width="854" height="510" src="https://www.youtube.com/embed/aKWVCv8uWDI" frameborder="0" allowfullscreen></iframe>
+* [The Emporer Gets a Job] (https://youtu.be/aKWVCv8uWDI) <iframe width="854" height="510" src="https://www.youtube.com/embed/aKWVCv8uWDI" frameborder="0" allowfullscreen></iframe>
+
+*[100 Years of East London Style] (https://youtu.be/7JxfgId3XTs)<iframe width="854" height="510" src="https://www.youtube.com/embed/7JxfgId3XTs" frameborder="0" allowfullscreen></iframe>
+
+*[the Guild](https://youtu.be/uSC2TMwyqzg) <iframe width="854" height="510" src="https://www.youtube.com/embed/uSC2TMwyqzg" frameborder="0" allowfullscreen></iframe>
 
 ## Audio 
 * [Suddenly I See] (https://soundcloud.com/jessica-wagner/14-suddenly-i-see-kt-tunstall)
