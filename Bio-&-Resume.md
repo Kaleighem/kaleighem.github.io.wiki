@@ -21,6 +21,9 @@ I am a Senior at Eastern Washington University getting a General Business Manage
 ### Crystal Mountain Resort Cashier
 * Responsible for thousands of dollars at a time 
 
+### Art Auction Manager 
+* Managed a small High School run auction to buy art supplies for local Elementary School 
+
 ## Skill Set
 ### Adobe Suite
  Have experience with
@@ -28,10 +31,8 @@ I am a Senior at Eastern Washington University getting a General Business Manage
 * Illustrator
 * InDesign
 
-### Skill B
-* Description 
-
-## Awards / Achievements / Additional Items
+## 
+*Awards / Achievements / Additional Items
 ## Contact Info
 ## Education
 1. High School
