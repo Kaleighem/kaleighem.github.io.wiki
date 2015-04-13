@@ -2,6 +2,10 @@
 
 * [Tea Etiquette in 1 Minute](https://youtu.be/-CPqsI2GyE0)<iframe width="854" height="510" src="https://www.youtube.com/embed/-CPqsI2GyE0" frameborder="0" allowfullscreen></iframe>
 
+* [Portlandia- Dumpster Diving] (https://youtu.be/vuD1oDth6es) <iframe width="854" height="510" src="https://www.youtube.com/embed/vuD1oDth6es" frameborder="0" allowfullscreen></iframe>
+
+8 [The Emporer Gets a Job] (https://youtu.be/aKWVCv8uWDI) <iframe width="854" height="510" src="https://www.youtube.com/embed/aKWVCv8uWDI" frameborder="0" allowfullscreen></iframe>
+
 ## Audio 
 * [Suddenly I See] (https://soundcloud.com/jessica-wagner/14-suddenly-i-see-kt-tunstall)
 <iframe width="100%" height="450" scrolling="no" frameborder="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/tracks/489338&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;visual=true"></iframe>
