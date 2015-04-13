@@ -26,4 +26,4 @@
 ## Pictures
 
 * ![pic](http://product-images.highwire.com/2145831/3179214.jpg)
- [![Alt text](/path/to/img.jpg)](http://example.net/)
+* ![Perdita] (https://denudees.files.wordpress.com/2014/09/31-hoppner-mary-robinson-perdita.jpg)
