@@ -1,6 +1,6 @@
 # Bio
 
-I am a Senior at Eastern Washington University getting a General Business Management degree, I also plan to minor in Visual Communication Design. In High School I participated in D.E.C.A, and was leader of the school’s National Art Honor Society. Living in a rural area often meant having the internet going out for days at a time. People thought the hundreds of hours of doodling I did was odd, but a girl must keep her sanity somehow when deprived of clumsy kitten videos.  I like an odd mix in my designs. My Love of petticoats and parasols work their way in to my monster slaying fighter.
+I am a Senior at Eastern Washington University getting a General Business Management degree, I also plan to minor in Visual Communication Design. In High School I participated in D.E.C.A, and was leader of the school’s National Art Honour Society. I even Spent the Summer in Germany with some of my fellow classmates through the international German American Partnership program Living in a rural area often meant having the internet going out for days at a time. People thought the hundreds of hours of doodling I did was odd, but a girl must keep her sanity somehow when deprived of clumsy kitten videos.  I like an odd mix in my designs. My Love of petticoats and parasols work their way in to my monster slaying fighter.
 
 # Resume
 
@@ -8,7 +8,7 @@ I am a Senior at Eastern Washington University getting a General Business Manage
 [Email: kaleighem@msn.com](mailto:kaleighem@msn.com)
 
 ## Education
-1. High School
+1. High School Graduated w/ Honors
   - 2008-2011
 2. Green River Community College
   - 2011-2013
@@ -19,9 +19,9 @@ I am a Senior at Eastern Washington University getting a General Business Manage
 
 ## Experiences
 ### Crystal Mountain Resort Cashier
-* Responsible for thousands of dollars at a time 
+* Handled thousands of dollars at a time 
 
-### Art Auction Manager 
+### Art Auction and Dinner Manager 
 * Managed a small High School run auction to buy art supplies for local Elementary School 
 
 ## Skill Set
@@ -31,15 +31,7 @@ I am a Senior at Eastern Washington University getting a General Business Manage
 * Illustrator
 * InDesign
 
-## 
-*Awards / Achievements / Additional Items
-## Contact Info
-## Education
-1. High School
-2. Community College
-3. Eastern
-
-## Experience
-## Skill Set
-* Design stuff
-* draw stuff
+## Awards / Achievements / Additional Items
+* Two King County Executive Awards for Outstanding Artistic Achievement 
+* Score of 5 on AP Studio Art Portfolio
+* Placed on Honour Roll
