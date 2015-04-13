@@ -25,5 +25,6 @@
 
 ## Pictures
 
-* ![pic](http://product-images.highwire.com/2145831/3179214.jpg)
+* ![Dice](http://product-images.highwire.com/2145831/3179214.jpg)
 * ![Perdita] (https://denudees.files.wordpress.com/2014/09/31-hoppner-mary-robinson-perdita.jpg)
+* ![Steampunk Parasol Holster](http://41.media.tumblr.com/a2d4ad1aa387d14808eb5cd4243bd686/tumblr_n0xvtnDnmJ1s3hp12o1_500.jpg)
