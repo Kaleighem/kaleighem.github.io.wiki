@@ -25,5 +25,5 @@
 
 ## Pictures
 
-* ![pic](http://cdn.playbuzz.com/cdn/82f51d40-1670-4d51-870f-9edb2eb8eb5a/e04e3897-3469-414f-80c1-2039900f83d9.jpg)
+* ![pic](http://product-images.highwire.com/2145831/3179214.jpg)
  [![Alt text](/path/to/img.jpg)](http://example.net/)
